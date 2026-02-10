@@ -14,7 +14,7 @@ Learn markdown through daily interactive lessons. Master markdown for LLMs, GitH
 
 ## 🚀 Try It Live
 
-[Launch Markdown Tutor](https://yourusername.github.io/markdown-tutor/)
+[Launch Markdown Tutor](https://ikimbo.github.io/markdown-tutor/)
 
 ## 📚 What You'll Learn
 
@@ -42,7 +42,7 @@ Learn markdown through daily interactive lessons. Master markdown for LLMs, GitH
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/markdown-tutor.git
+git clone https://github.com/ikimbo/markdown-tutor.git
 
 # Open in browser
 cd markdown-tutor
