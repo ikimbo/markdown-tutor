@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Tutor - Learn Markdown Daily</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Markdown Tutor</h1>
+            <p class="tagline">Master markdown for LLMs, GitHub, and everyday writing</p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressBar"></div>
+                <span class="progress-text" id="progressText">0/15 lessons</span>
+            </div>
+        </header>
+
+        <main>
+            <nav class="lesson-nav">
+                <button id="prevBtn" class="nav-btn">← Previous</button>
+                <span id="lessonTitle" class="lesson-number">Lesson 1</span>
+                <button id="nextBtn" class="nav-btn">Next →</button>
+            </nav>
+
+            <div class="lesson-content">
+                <div class="lesson-info">
+                    <h2 id="lessonHeading"></h2>
+                    <div id="lessonDescription" class="description"></div>
+                    <div id="lessonTips" class="tips"></div>
+                </div>
+
+                <div class="practice-area">
+                    <div class="editor-section">
+                        <div class="section-header">
+                            <h3>✏️ Practice Here</h3>
+                            <button id="resetBtn" class="reset-btn">Reset</button>
+                        </div>
+                        <textarea
+                            id="markdownInput"
+                            placeholder="Type your markdown here..."
+                            spellcheck="false"
+                        ></textarea>
+                    </div>
+
+                    <div class="preview-section">
+                        <div class="section-header">
+                            <h3>👁️ Live Preview</h3>
+                            <button id="copyBtn" class="copy-btn">Copy</button>
+                        </div>
+                        <div id="preview" class="preview-box"></div>
+                    </div>
+                </div>
+
+                <div class="exercise-section">
+                    <h3>🎯 Exercise</h3>
+                    <p id="exercisePrompt"></p>
+                    <div id="exerciseHint" class="hint"></div>
+                    <button id="checkBtn" class="check-btn">Check Answer</button>
+                    <button id="showAnswerBtn" class="show-answer-btn">Show Answer</button>
+                    <div id="feedback" class="feedback"></div>
+                </div>
+
+                <div class="lesson-footer">
+                    <button id="completeBtn" class="complete-btn">Mark Complete & Continue</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Practice daily to make markdown your second language 💪</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="lessons.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
